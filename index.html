@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>StarMiner Idle</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+<div id="stars"></div>
+
+
+<header>
+
+<h1>🚀 StarMiner Idle</h1>
+
+<p>Build your galactic mining empire</p>
+
+</header>
+
+
+
+<div class="game">
+
+
+<section class="galaxy">
+
+<h2>🌌 Galaxy Map</h2>
+
+<div id="planetArea">
+
+<div class="planet unlocked">
+🌑
+<br>
+Moon Mine
+</div>
+
+
+<div class="planet locked">
+🔴
+<br>
+Mars
+</div>
+
+
+<div class="planet locked">
+🟣
+<br>
+Nebula
+</div>
+
+</div>
+
+</section>
+
+
+
+
+
+<section class="resources">
+
+<h2>Resources</h2>
+
+
+<div class="cards">
+
+<div>
+🪨 Ore
+<br>
+<span id="ore">0</span>
+</div>
+
+
+<div>
+🔷 Titanium
+<br>
+<span id="titanium">0</span>
+</div>
+
+
+<div>
+💎 Crystal
+<br>
+<span id="crystal">0</span>
+</div>
+
+
+<div>
+☢ Uranium
+<br>
+<span id="uranium">0</span>
+</div>
+
+
+<div>
+⭐ Galactic Knowledge
+<br>
+<span id="knowledge">0</span>
+</div>
+
+</div>
+
+</section>
+
+
+
+
+
+
+<section class="mine">
+
+
+<h2>⛏ Mining Operation</h2>
+
+
+<img id="asteroid"
+src="assets/asteroid.svg">
+
+
+<p>
+
+Mining Power:
+
+<span id="power">
+1
+</span>
+
+</p>
+
+
+
+<button id="mineButton">
+
+Mine Asteroid
+
+</button>
+
+
+</section>
+
+
+
+
+
+
+
+
+<section class="fleet">
+
+
+<h2>🚀 Fleet</h2>
+
+
+<div class="ship">
+
+<h3>Mining Drone</h3>
+
+Level:
+<span id="droneLevel">0</span>
+
+<br>
+
+Production:
++1/sec
+
+<br>
+
+Cost:
+<span id="droneCost">10</span>
+
+<br>
+
+<button id="droneUpgrade">
+
+Upgrade
+
+</button>
+
+</div>
+
+
+
+
+
+<div class="ship">
+
+<h3>Laser Extractor</h3>
+
+Level:
+<span id="laserLevel">0</span>
+
+<br>
+
+Production:
++5/sec
+
+<br>
+
+Cost:
+<span id="laserCost">100</span>
+
+<br>
+
+<button id="laserUpgrade">
+
+Upgrade
+
+</button>
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+<section class="base">
+
+
+<h2>🏭 Space Base</h2>
+
+
+<button id="research">
+
+Upgrade Research Lab
+
+</button>
+
+
+<p>
+
+Offline Efficiency:
+
+<span id="offline">
+
+50%
+
+</span>
+
+</p>
+
+
+</section>
+
+
+
+
+
+
+
+
+<section class="galaxyReset">
+
+
+<h2>🌌 New Galaxy</h2>
+
+
+<p>
+
+Reset progress and gain permanent bonuses.
+
+</p>
+
+
+<button id="resetGalaxy">
+
+Create New Galaxy
+
+</button>
+
+
+</section>
+
+
+
+
+
+
+
+
+<section>
+
+<h2>🏆 Achievements</h2>
+
+<ul id="achievementList">
+
+</ul>
+
+</section>
+
+
+
+
+
+<button id="save">
+
+Save Game
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+
+
+<div id="offlinePopup">
+
+
+<div class="popup">
+
+
+<h2>Welcome Back 🚀</h2>
+
+
+<p id="offlineText"></p>
+
+
+<button id="collect">
+
+Collect
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<script src="game.js"></script>
+
+
+</body>
+
+</html>

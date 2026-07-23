@@ -1,0 +1,17 @@
+<svg width="300" height="300" xmlns="http://www.w3.org/2000/svg">
+
+<defs>
+<radialGradient id="rock">
+<stop offset="0%" stop-color="#bdbdbd"/>
+<stop offset="100%" stop-color="#333333"/>
+</radialGradient>
+</defs>
+
+<circle cx="150" cy="150" r="100" fill="url(#rock)"/>
+
+<circle cx="100" cy="110" r="18" fill="#222"/>
+<circle cx="190" cy="90" r="12" fill="#222"/>
+<circle cx="170" cy="190" r="25" fill="#222"/>
+<circle cx="90" cy="190" r="10" fill="#222"/>
+
+</svg>

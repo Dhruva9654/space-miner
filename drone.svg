@@ -1,0 +1,24 @@
+<svg width="300" height="200" xmlns="http://www.w3.org/2000/svg">
+
+<rect x="80" y="70" width="140" height="60"
+rx="20"
+fill="#00d9ff"/>
+
+<circle cx="100" cy="100" r="15" fill="white"/>
+<circle cx="200" cy="100" r="15" fill="white"/>
+
+<line x1="80" y1="100"
+x2="30" y2="70"
+stroke="#00d9ff"
+stroke-width="8"/>
+
+<line x1="220" y1="100"
+x2="270" y2="70"
+stroke="#00d9ff"
+stroke-width="8"/>
+
+<circle cx="150" cy="100"
+r="12"
+fill="#0055ff"/>
+
+</svg>
